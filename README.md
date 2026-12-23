@@ -68,7 +68,6 @@ Ist ein Text zu kurz, analysiert Saytrue ihn nicht und nennt den Grund. In Pro p
 - **Formulierungsalternativen (Pro):** drei Fassungen derselben Aussage, direkt, empathisch und deeskalierend. Im Verlauf per Knopf, für Text aus anderen Programmen über das macOS-Dienste-Menü oder ein Tastenkürzel, das den markierten Text in Saytrue oder die Zwischenablage nimmt. Die Anrede erkennt Saytrue am Text; für einen Satz ohne eigene Anrede lässt sie sich im Dialog auf Du oder Sie stellen. In den Store-Ausgaben wirkt das Tastenkürzel nur, solange Saytrue im Vordergrund ist.
 - **Coaching (Pro):** fasst auf Anforderung die Ergebnisse der Analysen zu Hinweisen für das eigene Sprechen zusammen.
 - **Reflexionsmodus (Pro):** Selbstreflexion (eigener Text), Fremdreflexion (zum Beispiel eine erhaltene Nachricht) und Gespräch (mehrere Sprecher).
-- **Bibelimpuls und Gebet (Free, standardmäßig aus):** ein bis drei thematisch passende Bibelstellen (Schlachter 2000 für Deutsch, World English Bible für die übrigen Sprachen, lokal gespeichert) und ein kurzes Gebet zum Text.
 - **Diktat und Schnellaufnahme:** Nur-Transkription mit gesprochener Zeichensetzung; Schnellaufnahme über das Tray-Menü legt den Text in die Zwischenablage (nicht unter Windows).
 - **Hilfe-Chat:** beantwortet Fragen zur App und zu den Ansätzen aus einer lokalen Wissensbasis.
 - **Speichern und Export:** Aufnahmen werden lokal gespeichert. Verlauf und Aufnahmen lassen sich als PDF, Word oder Markdown exportieren, Aufnahmen zusätzlich als JSON mit den Rohdaten.
@@ -90,7 +89,6 @@ Free und Pro sind getrennte Ausgaben der App. Pro gibt es nur in den Stores; au�
 | Coaching | ❌ | ✅ |
 | Fremdreflexion und Gespräch | ❌ | ✅ |
 | Wächter je Analyse | ❌ (nur Mindestlänge) | ✅ |
-| Bibelimpuls und Gebet | ✅ | ✅ |
 | Hilfe-Chat, Export | ✅ | ✅ |
 
 ---
@@ -108,7 +106,7 @@ Free und Pro sind getrennte Ausgaben der App. Pro gibt es nur in den Stores; au�
 | iPhone, iPad | ab iOS und iPadOS 26 | App Store: [Free](https://apps.apple.com/app/id6821602333), [Pro](https://apps.apple.com/app/id6821602496), dieselben Einträge wie für den Mac | Free, Pro |
 | Android | ab Android 8, Spracherkennung ab Android 13 | Google Play: [Free](https://play.google.com/store/apps/details?id=com.fidpa.saytrue), [Pro](https://play.google.com/store/apps/details?id=com.fidpa.saytrue.pro) | Free, Pro |
 
-Stand aller Wege (13.11.2026): Version 0.7.0 ist als GitHub-Release (macOS, Windows, Linux), über Homebrew, im Snap Store (Kanal stable) und im APT-Repository veröffentlicht; Saytrue Free ist im Microsoft Store und im App Store (Mac, iPhone und iPad) erhältlich, Saytrue Pro im Microsoft Store und im App Store (Mac, iPhone und iPad), winget folgt. Bei Google Play sind beide Ausgaben in Version 0.7.0 öffentlich (22.12.2026). macOS mit Apple Silicon ist die Hauptplattform der Entwicklung. Unterschiede je Plattform: MLX-Whisper nur auf Apple Silicon; der App-Store-Build hat statt des globalen Tastenkürzels eines innerhalb der App; auf iPhone und iPad wandelt die Spracherkennung des Systems Gesprochenes in Text um, die Analysen laufen mit Apple Intelligence oder einem Cloud-Anbieter (kein Ollama); auf Android laufen die Analysen nur über einen Cloud-Anbieter mit eigenem API-Schlüssel; Store-Ausgaben aktualisieren sich über den Store, einen In-App-Updater gibt es nur bei den Linux-Paketen .deb und .AppImage. Die Linux-Pakete brauchen glibc 2.39 oder neuer (Ubuntu 24.04, Debian 13, Fedora 40 und neuer).
+Stand aller Wege (23.12.2026): Version 0.8.0 ist als GitHub-Release (macOS, Windows, Linux), über Homebrew, im Snap Store (Kanal stable) und im APT-Repository veröffentlicht. Free und Pro gibt es im App Store (Mac, iPhone und iPad), im Microsoft Store und bei Google Play; dort erscheint 0.8.0, sobald der jeweilige Store sie geprüft hat, bis dahin 0.7.0. winget folgt. macOS mit Apple Silicon ist die Hauptplattform der Entwicklung. Unterschiede je Plattform: MLX-Whisper nur auf Apple Silicon; der App-Store-Build hat statt des globalen Tastenkürzels eines innerhalb der App; auf iPhone und iPad wandelt die Spracherkennung des Systems Gesprochenes in Text um, die Analysen laufen mit Apple Intelligence oder einem Cloud-Anbieter (kein Ollama); auf Android laufen die Analysen nur über einen Cloud-Anbieter mit eigenem API-Schlüssel; Store-Ausgaben aktualisieren sich über den Store, einen In-App-Updater gibt es nur bei den Linux-Paketen .deb und .AppImage. Die Linux-Pakete brauchen glibc 2.39 oder neuer (Ubuntu 24.04, Debian 13, Fedora 40 und neuer).
 
 ---
 

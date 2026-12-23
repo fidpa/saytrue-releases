@@ -27,7 +27,7 @@ Version 0.1.0 ist veröffentlicht; Downloads und Store-Links stehen unter [Platt
 
 ## Stand
 
-Version 0.1.0, veröffentlicht am 14.10.2026. Welche Wege schon offen sind, steht unter [Plattformen](#plattformen). Saytrue Free gibt es seit 23.10.2026 auch fürs iPhone; Android ist in Arbeit.
+Version 0.1.0, veröffentlicht am 14.10.2026. Welche Wege schon offen sind, steht unter [Plattformen](#plattformen). Saytrue Free gibt es seit 23.10.2026 auch fürs iPhone, Free und Pro für Android bei Google Play.
 
 Free ist kostenlos, Pro wird ein Einmalkauf ohne Abo; den Preis zeigen die Stores mit der Veröffentlichung.
 
@@ -106,8 +106,9 @@ Free und Pro sind getrennte Ausgaben der App. Pro gibt es nur in den Stores; au�
 | Linux | x64, ARM64 | .deb, .rpm, .AppImage im [GitHub-Release](https://github.com/fidpa/saytrue-releases/releases/latest) | Free |
 | Linux | x64 | [Snap Store](https://snapcraft.io/saytrue): `sudo snap install saytrue` | Free |
 | iPhone, iPad | ab iOS und iPadOS 26 | App Store: [Free](https://apps.apple.com/app/id6821602333), [Pro](https://apps.apple.com/app/id6821602496), dieselben Einträge wie für den Mac | Free, Pro |
+| Android | ab Android 8, Spracherkennung ab Android 13 | Google Play: [Free](https://play.google.com/store/apps/details?id=com.fidpa.saytrue), [Pro](https://play.google.com/store/apps/details?id=com.fidpa.saytrue.pro) | Free, Pro |
 
-Stand aller Wege (13.11.2026): Version 0.7.0 ist als GitHub-Release (macOS, Windows, Linux), über Homebrew, im Snap Store (Kanal stable) und im APT-Repository veröffentlicht; Saytrue Free ist im Microsoft Store und im App Store (Mac, iPhone und iPad) erhältlich, Saytrue Pro im Microsoft Store und im App Store (Mac, iPhone und iPad), winget folgt. macOS mit Apple Silicon ist die Hauptplattform der Entwicklung. Unterschiede je Plattform: MLX-Whisper nur auf Apple Silicon; der App-Store-Build hat statt des globalen Tastenkürzels eines innerhalb der App; auf iPhone und iPad wandelt die Spracherkennung des Systems Gesprochenes in Text um, die Analysen laufen mit Apple Intelligence oder einem Cloud-Anbieter (kein Ollama); Store-Ausgaben aktualisieren sich über den Store, einen In-App-Updater gibt es nur bei den Linux-Paketen .deb und .AppImage. Die Linux-Pakete brauchen glibc 2.39 oder neuer (Ubuntu 24.04, Debian 13, Fedora 40 und neuer).
+Stand aller Wege (13.11.2026): Version 0.7.0 ist als GitHub-Release (macOS, Windows, Linux), über Homebrew, im Snap Store (Kanal stable) und im APT-Repository veröffentlicht; Saytrue Free ist im Microsoft Store und im App Store (Mac, iPhone und iPad) erhältlich, Saytrue Pro im Microsoft Store und im App Store (Mac, iPhone und iPad), winget folgt. Bei Google Play sind beide Ausgaben in Version 0.7.0 öffentlich (22.12.2026). macOS mit Apple Silicon ist die Hauptplattform der Entwicklung. Unterschiede je Plattform: MLX-Whisper nur auf Apple Silicon; der App-Store-Build hat statt des globalen Tastenkürzels eines innerhalb der App; auf iPhone und iPad wandelt die Spracherkennung des Systems Gesprochenes in Text um, die Analysen laufen mit Apple Intelligence oder einem Cloud-Anbieter (kein Ollama); auf Android laufen die Analysen nur über einen Cloud-Anbieter mit eigenem API-Schlüssel; Store-Ausgaben aktualisieren sich über den Store, einen In-App-Updater gibt es nur bei den Linux-Paketen .deb und .AppImage. Die Linux-Pakete brauchen glibc 2.39 oder neuer (Ubuntu 24.04, Debian 13, Fedora 40 und neuer).
 
 ---
 

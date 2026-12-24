@@ -2,7 +2,7 @@
 
 > **Die rechten Worte finden**
 
-[![Version](https://img.shields.io/badge/version-0.8.0-blue.svg)](#stand)
+[![Version](https://img.shields.io/badge/version-0.9.0-blue.svg)](#stand)
 [![Release](https://img.shields.io/badge/release-0.1.0-green.svg)](https://github.com/fidpa/saytrue-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)](#plattformen)
 [![Languages](https://img.shields.io/badge/i18n-15%20languages-blue.svg)](#weitere-funktionen)
@@ -100,7 +100,7 @@ Free und Pro sind getrennte Ausgaben der App. Pro gibt es nur in den Stores; au�
 | macOS | Apple Silicon, Intel | App Store: [Free](https://apps.apple.com/app/id6821602333), [Pro](https://apps.apple.com/app/id6821602496) | Free, Pro |
 | macOS | Apple Silicon, Intel | Homebrew: `brew install --cask fidpa/saytrue/saytrue` | Free |
 | Windows | x64 | Microsoft Store: [Free](https://apps.microsoft.com/detail/9P9290WR9C6J), [Pro](https://apps.microsoft.com/detail/9P3KJNXH5X3S) | Free, Pro |
-| Windows | x64 | Installer (NSIS) im [GitHub-Release](https://github.com/fidpa/saytrue-releases/releases/latest), winget folgt | Free |
+| Windows | x64 | Installer (NSIS) im [GitHub-Release 0.8.0](https://github.com/fidpa/saytrue-releases/releases/tag/v0.8.0), winget folgt | Free |
 | Linux | x64, ARM64 | .deb, .rpm, .AppImage im [GitHub-Release](https://github.com/fidpa/saytrue-releases/releases/latest) | Free |
 | Linux | x64 | [Snap Store](https://snapcraft.io/saytrue): `sudo snap install saytrue` | Free |
 | iPhone, iPad | ab iOS und iPadOS 26 | App Store: [Free](https://apps.apple.com/app/id6821602333), [Pro](https://apps.apple.com/app/id6821602496), dieselben Einträge wie für den Mac | Free, Pro |
@@ -154,4 +154,4 @@ Alle Rechte vorbehalten. Nutzungsbedingungen: [saytrue.de/eula](https://saytrue.
 
 ---
 
-**Autor:** Marc Allgeier | **Version:** 0.8.0
+**Autor:** Marc Allgeier | **Version:** 0.9.0

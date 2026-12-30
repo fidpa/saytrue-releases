@@ -4,7 +4,7 @@ Danke, dass du hilfst, Saytrue sicher zu halten.
 
 ## Betroffene Versionen
 
-Saytrue ist noch nicht veröffentlicht. Nach dem ersten Release erhält nur die jeweils neueste Version Sicherheitskorrekturen.
+Nur die jeweils neueste Version erhält Sicherheitskorrekturen. Sie erscheinen nur im App Store, bei Google Play und im Microsoft Store.
 
 ## So meldest du eine Lücke
 
@@ -21,4 +21,4 @@ Du bekommst innerhalb von sieben Tagen eine Eingangsbestätigung. Bestätigte L�
 
 ## Geltungsbereich
 
-Die App Saytrue (macOS, Windows, Linux), ihre Installations- und Einrichtungsskripte, der Update-Mechanismus und die Website saytrue.de. Nicht dazu gehören Dienste Dritter, die Saytrue anbindet (Ollama, OpenAI, Anthropic, Mistral, Apple Intelligence); Lücken dort bitte direkt beim Anbieter melden.
+Die App Saytrue (macOS, iPhone, iPad, Android, Windows, Linux), ihre Installations- und Einrichtungsskripte, der Update-Mechanismus und die Website saytrue.de. Nicht dazu gehören Dienste Dritter, die Saytrue anbindet (Ollama, OpenAI, Anthropic, Mistral, Apple Intelligence); Lücken dort bitte direkt beim Anbieter melden.
